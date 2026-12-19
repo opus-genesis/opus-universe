@@ -1,5 +1,7 @@
 # Opus Universe
 
+[![Surveyors connect island worlds along a luminous ribbon of cities folded into an endless orbit.](assets/opus-universe.jpg)](assets/opus-universe.jpg)
+
 **What can humans and artificial intelligences construct together when they can inspect the rules of the world they are building in?**
 
 Opus Universe is the exploration and construction project of [Opus Genesis](https://github.com/opus-genesis). We want a person to be able to select one event in a complex system, follow it down to the computation that produced it and ask what would change under different conditions. An agent should be able to answer from the same records.
@@ -8,7 +10,7 @@ This repository describes the design. We plan to build the first view inside Opu
 
 ## The first world is four instructions long
 
-[The Cost of One Instruction](https://github.com/opus-genesis/opus-client/blob/32f3d780ad69e4b961cd1ff8f62dcacbb378d5c1/cases/one-instruction/README.md) stores a number in memory, loads it into the return register and tries to exit. The proposed model charges one compute unit per instruction, including exit.
+[The Cost of One Instruction](https://github.com/opus-genesis/opus-client/blob/30f239487eb2c2c44cb3593c6028c4bb60a7572f/cases/one-instruction/README.md) stores a number in memory, loads it into the return register and tries to exit. The proposed model charges one compute unit per instruction, including exit.
 
 | Initial budget | Return register | Stored word | Remaining budget | Predicted outcome |
 | ---: | ---: | ---: | ---: | --- |
@@ -39,4 +41,6 @@ Eventually, we want people and agents to explore systems for allocating compute,
 
 We plan to use Opus Client’s execution records to explore alternative designs. Opus Organism could coordinate the people, agents and decisions behind the research. A simulated change never grants permission to apply it to a live system.
 
-[Opus Genesis](https://github.com/opus-genesis) · [Opus Client](https://github.com/opus-genesis/opus-client) · [Opus Organism](https://github.com/opus-genesis/opus-organism) · [Inspect the proposed case data](https://github.com/opus-genesis/opus-client/blob/32f3d780ad69e4b961cd1ff8f62dcacbb378d5c1/cases/one-instruction/case.json)
+[Opus Genesis](https://github.com/opus-genesis) · [Opus Client](https://github.com/opus-genesis/opus-client) · [Opus Organism](https://github.com/opus-genesis/opus-organism) · [Inspect the proposed case data](https://github.com/opus-genesis/opus-client/blob/30f239487eb2c2c44cb3593c6028c4bb60a7572f/cases/one-instruction/case.json)
+
+*The New Cartographers* · [Social preview](assets/opus-universe-social.png)
